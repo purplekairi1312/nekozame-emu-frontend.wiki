@@ -1,5 +1,5 @@
 **nekozame-emu-frontend**
 
-- [nekozame-emu-frontend](Home)
+- [Home](Home)
 - [Guide](Guide)
 - [Credits](Credits)
