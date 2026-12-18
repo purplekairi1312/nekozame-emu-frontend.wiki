@@ -1,6 +1,6 @@
 # nekozame-emu-frontend
 
-<p align="center"><img src="https://git.sr.ht/~purplekairi1312/nekozame-emu-frontend/blob/main/nekozame/preview.png" alt="The Mega Drive's page in nekozame-emu-frontend on a Steam Deck, in nekozame's ocean magazine theme"></p>
+<p align="center"><img src="https://github.com/purplekairi1312/nekozame-emu-frontend/blob/main/nekozame/preview.png?raw=true" alt="The Mega Drive's page in nekozame-emu-frontend on a Steam Deck, in nekozame's ocean magazine theme"></p>
 
 nekozame's emulation frontend: a fork of [ES-DE](https://es-de.org) with nekozame's theme and new functions. On [nekozame os](https://github.com/purplekairi1312/nekozame-os), `nekozame-emu esde on` installs it.
 
@@ -107,5 +107,5 @@ Every image and drawing, one by one, with its source and license: [Credits](Cred
 
 The theme and the music aren't in this repo. They come with nekozame os:
 
-- The theme: GPL-3.0-or-later. Its photos are public domain (NOAA, Kawahara Keiga's paintings from the Naturalis Biodiversity Center, most of Evan-Amos's console photos); a few console photos are CC BY-SA 3.0. Each one is listed with its source and license in [photos/CREDITS.txt](https://github.com/purplekairi1312/nekozame-os/blob/main/system_files/usr/share/nekozame-os/es-de/photos/CREDITS.txt).
-- The music, "dolphin sanctuary": © 2026 purplekairi1312, all rights reserved. It isn't under the GPL. It may only be played as part of nekozame; copying it out, unscrambling it or sharing it isn't allowed without written permission ([its license](https://github.com/purplekairi1312/nekozame-os/blob/main/system_files/usr/share/nekozame-os/es-de/music/LICENSE)).
+- The theme: GPL-3.0-or-later. Its photos are public domain (NOAA, Kawahara Keiga's paintings from the Naturalis Biodiversity Center, most of Evan-Amos's console photos); a few console photos are CC BY-SA 3.0. Each one is listed with its source and license in [photos/CREDITS.txt](https://github.com/purplekairi1312/nekozame-emu-frontend/blob/main/nekozame/photos/CREDITS.txt).
+- The music, "dolphin sanctuary": © 2026 purplekairi1312, all rights reserved. It isn't under the GPL. It may only be played as part of nekozame; copying it out, unscrambling it or sharing it isn't allowed without written permission ([its license](https://github.com/purplekairi1312/nekozame-emu-frontend/blob/main/nekozame/music/LICENSE)).
